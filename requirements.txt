@@ -1,0 +1,8 @@
+streamlit>=1.42.0
+streamlit-folium>=0.24.0
+folium>=0.18.0
+requests>=2.32.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+joblib>=1.4.0
